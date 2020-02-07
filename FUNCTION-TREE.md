@@ -1,3 +1,3 @@
 |DISC THHROWING MACHINE|
 |------------|
-|holding disc| launching the disc |indications|
+|holding disc|launching the disc|indications|
