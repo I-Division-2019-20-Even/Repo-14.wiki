@@ -40,4 +40,8 @@ using
 
 ## To indicate the launch of disc
 
+![Untitled Diagram](https://user-images.githubusercontent.com/59924740/75342633-caef5580-58bc-11ea-8d0f-b7ebf144657d.png))
+ 
+
+## to count the number of discs launched
 
