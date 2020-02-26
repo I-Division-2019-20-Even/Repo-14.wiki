@@ -45,3 +45,9 @@ using
 
 ## to count the number of discs launched
 
+
+## to calculate the distance traveled by disc
+
+![Untitled Diagram (2)](https://user-images.githubusercontent.com/59924740/75343543-bad87580-58be-11ea-8aa7-21bc1260244c.jpg)
+
+
