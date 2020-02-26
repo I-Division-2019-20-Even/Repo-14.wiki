@@ -21,7 +21,7 @@ using
 
 3)seven segment display
 
-![Daring Wolt (1)](https://user-images.githubusercontent.com/59924740/74757392-f01c0c80-529b-11ea-8a6d-ce09d709f39c.png
+![Daring Wolt](https://user-images.githubusercontent.com/59924740/74757392-f01c0c80-529b-11ea-8a6d-ce09d709f39c.png)
 
 ## to calculate and display the distance travelled 
 using
@@ -35,4 +35,9 @@ using
 4)16*2 LCD
 
 ![Daring Wolt (2)](https://user-images.githubusercontent.com/59924740/74760362-4be89480-52a0-11ea-9607-9744bf61e4f5.png)
+
+# FLOW CHART
+
+## To indicate the launch of disc
+
 
