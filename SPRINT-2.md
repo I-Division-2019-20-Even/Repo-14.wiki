@@ -2,7 +2,7 @@
 launching of the disc
 ## 
 ## to control the speed of disc
-using
+
 
 1)Arduino
 
