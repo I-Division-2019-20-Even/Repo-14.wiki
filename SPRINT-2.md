@@ -1,18 +1,13 @@
 # 
 launching of the disc
-## 
-## to control the speed of disc
-
+##  to control the speed of disc
+### 
 |MATERIALS|COST|DESCRIPTION OR QUANTITY|
 | ------- | ------- | ------------- |
 |1-Arduino|800-1000 RS| 1 |
-
 |2-DC motor| 100-200 RS| 1|
-
 |3-transistor|50-100 RS|2-4|
-
 |4-resistor|5-10 RS|5-10|
-
 |5-potentiometer|50-100 rs|1-2|
 
 ![](![Daring Wolt (3)](https://user-images.githubusercontent.com/59924740/74761935-e944c800-52a2-11ea-884b-db6c1dabb8ac.png))
