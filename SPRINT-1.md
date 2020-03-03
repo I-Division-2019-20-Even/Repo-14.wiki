@@ -1,9 +1,8 @@
-# 
-![MO](![MODEL](https://user-images.githubusercontent.com/60094585/75667019-e5e70e80-5c9c-11ea-8fed-e609771dcd12.png))
-##The process of pushing the disc from the holder by servo motor
+# The process of pushing the disc from the holder by servo motor
 1) Disc Holder 
 2) Servo Motor
 3) Path Tracer
 4) Rotating wheel (when disc touches it gets launched)
 5)Table to hold all the above components
+#![MO](![MODEL](https://user-images.githubusercontent.com/60094585/75667019-e5e70e80-5c9c-11ea-8fed-e609771dcd12.png))
 
