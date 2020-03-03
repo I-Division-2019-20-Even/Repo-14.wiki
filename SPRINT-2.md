@@ -3,7 +3,8 @@ launching of the disc
 ## 
 ## to control the speed of disc
 
-
+|MATERIALS|COST|CIRCUIT |DESCRIPTION|
+| ------- | ------- | ------------- |
 1)Arduino
 
 2)DC motor
