@@ -17,3 +17,9 @@ FLOW CHART
 ## DC motor
 ![dc motor](![gt achivements](https://user-images.githubusercontent.com/60094585/75842584-b51aec80-5df6-11ea-9889-60b5a6b6bc3a.png))
 ![GF](![Untitled Diagram](https://user-images.githubusercontent.com/60070916/74837852-68d8a280-5348-11ea-95c5-ecaa9a4fe054.jpg))
+
+
+
+![sh](https://user-images.githubusercontent.com/60025609/74602429-610dc980-50ce-11ea-951e-d373e7360a4f.png)
+
+![hello](https://user-images.githubusercontent.com/60025609/74602480-de393e80-50ce-11ea-92a9-b810f51a7b9a.png)
