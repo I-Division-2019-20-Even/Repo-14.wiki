@@ -8,6 +8,7 @@
 
 4) Rotating wheel (when disc touches it gets launched)
 5) Table to hold all the above components
+![MODEL](https://user-images.githubusercontent.com/60094585/75842940-cf08ff00-5df7-11ea-9c13-d7a8f00000c0.png)
 
 #
 
