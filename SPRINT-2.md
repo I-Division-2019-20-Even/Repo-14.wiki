@@ -14,4 +14,6 @@ launching of the disc
 
 ###
 FLOW CHART
+## DC motor
+![dc motor](![gt achivements](https://user-images.githubusercontent.com/60094585/75842584-b51aec80-5df6-11ea-9889-60b5a6b6bc3a.png))
 ![GF](![Untitled Diagram](https://user-images.githubusercontent.com/60070916/74837852-68d8a280-5348-11ea-95c5-ecaa9a4fe054.jpg))
