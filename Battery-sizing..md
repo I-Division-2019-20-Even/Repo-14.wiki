@@ -1,4 +1,4 @@
-# Components which require electric current are
+## Components which require electric current are
 1. 2 DC motors 
 2. 2 IR sensor
 3. LED Display
