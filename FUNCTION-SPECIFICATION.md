@@ -1,4 +1,4 @@
-#FUNCTIONAL SPECIFICATIONS OF DISC LAUNCHING MACHINE ARE:
+# FUNCTIONAL SPECIFICATIONS OF DISC LAUNCHING MACHINE ARE:
 * Traversing the disc from disc holder to the launcher using the push force of DC motor.
 * launching the disc using low torque high spin principle of DC motor. 
 
