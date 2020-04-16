@@ -14,7 +14,7 @@ Where τ-Torque in Nm
       r-length in m
 
 τ=μmg*r
-τ=0.6*0.25*.10
+τ=(0.6*0.25*0.10) 
 τ=0.015 Nm
 
 ***Factor of Safety***
