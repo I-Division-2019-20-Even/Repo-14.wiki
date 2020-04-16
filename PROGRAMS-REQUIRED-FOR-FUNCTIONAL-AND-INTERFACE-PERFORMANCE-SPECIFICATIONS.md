@@ -1,2 +1,6 @@
-![HJ](![image](https://user-images.githubusercontent.com/60070916/79479617-a9902780-802a-11ea-88ff-e24605bd38db.png))
+1)
+## TO PUSH THE DISC FROM DISC HOLDER TO LAUNCHER
 ![image](https://user-images.githubusercontent.com/60070916/79479617-a9902780-802a-11ea-88ff-e24605bd38db.png)
+
+2)
+## TO INDICATE THE SUCCESSFUL LAUNCH OF DISC BY BLINKING LED
