@@ -20,4 +20,5 @@ Where τ-Torque in Nm
 τ=0.015 Nm
 
 ***Factor of Safety***
+
 Factor of Safety=τ*1.5=0.0225Nm
