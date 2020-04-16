@@ -13,12 +13,12 @@ Where τ-Torque in Nm
       F-Force in N
       r-length in m
 
-τ=μmg*r
+τ=μmg * r
 
 τ=(0.6 * 0.25 * 0.10) 
 
 τ=0.015 Nm
 
-***Factor of Safety***
+**Factor of Safety**
 
 Factor of Safety=τ*1.5=0.0225Nm
